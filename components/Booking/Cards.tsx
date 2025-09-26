@@ -6,7 +6,7 @@ export const Cards = () => {
      const [activeIndex,setActiveIndex]=useState<any>();
   return (
     <div>
-        <h2 className='text-[14px] font-medium'>Payment mithod</h2>
+        <h2 className='text-[14px] font-medium'>Payment Method</h2>
         <div className='grid grid-cols-5 mt-2 pl-2'>
             {CardsList.map((item,index)=>(
                 <div key={index} className={`w-[50px] border-[1px] flex items-center justify-center rounded-md border-amber-50 cursor-pointer hover:scale-110 transition-all hover:border-yellow-400 ${activeIndex==index ? 'border-yellow-400 border-[2px]':"border-gray-300"}`} 

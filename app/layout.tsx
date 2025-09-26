@@ -40,6 +40,7 @@ export default function RootLayout({
         <NavBar />
         <SelectedCarAmountProvider>{children}</SelectedCarAmountProvider>
         <Script src="https://checkout.razorpay.com/v1/checkout.js" strategy="beforeInteractive"/>
+        
       </body>
     </html>
     </ClerkProvider>

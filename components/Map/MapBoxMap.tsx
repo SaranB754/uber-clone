@@ -10,6 +10,7 @@ import { DirectionDataContext } from "@/context/DirectionDataContext";
 import { MapBoxRoute } from "./MapBoxRoute";
 import { DistanceTime } from "./DistanceTime";
 
+
 const MAPBOX_DRIVING_ENDPOINT = "https://api.mapbox.com/directions/v5/mapbox/driving/";
 const session_token = "3b0e6772-01db-454c-be67-e91fd166fcea";
 type Location = {
@@ -72,7 +73,7 @@ const MapBoxMap = () => {
 
   const getDirectionRoute = async () => {
   try {
-    const res = await fetch(
+    const res = await fetch( 
       MAPBOX_DRIVING_ENDPOINT +
         sourceCordinates.lng + "," +
         sourceCordinates.lat + ";" +
@@ -132,6 +133,8 @@ const MapBoxMap = () => {
         <DistanceTime />
 
       </div>  
+     
+          
     </div>
     
   );

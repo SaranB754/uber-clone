@@ -7,7 +7,7 @@ import { DestinationCordiContext } from "@/context/DestinationCordiContext";
 import { useState,useEffect } from "react";
 import { DirectionDataContext } from "@/context/DirectionDataContext";
 import { SelectedCarAmountContext } from "@/context/SelectedCarAmountContext";
-
+import FeaturePanel from '@/components/FeaturePanel/FeaturePanel';
 
 interface LocationType {
   lat: number;
@@ -43,12 +43,20 @@ export default function Home() {
   <div className="">
     <Booking />
   </div>
-
-  
-  <div className="col-span-2 ">
-    <MapBoxMap />
+<div className="col-span-2 relative">
+  <MapBoxMap />
+  {/* <div className="flex justify-center mt-4 w-full"> */}
+  <div className="">
+    <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2 w-[80%] h-screen md:h-[10%] ">
+    <FeaturePanel />
+  </div>
+  </div>
+    
   </div>
 </div>
+{/* </div> */}
+  
+  
       
  </SelectedCarAmountContext.Provider>     
 </DirectionDataContext.Provider>    

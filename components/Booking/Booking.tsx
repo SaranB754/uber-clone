@@ -30,12 +30,13 @@ const Booking = () => {
       >
         <AutocompleteAddress />
       </div>
+       <Cards />
       <Cars />
-      <Cards />
-      <button className= {`w-full bg-yellow-400 p-1 rounded-md mt-4 ${!carAmount?'bg-gray-200':null}`}
+     
+      {/* <button className= {`w-full bg-yellow-400 p-1 rounded-md mt-4 ${!carAmount?'bg-gray-200':null}`}
       onClick={()=>router.push('/payment')}>
         Book
-      </button>
+      </button> */}
     </div>
   );
 };

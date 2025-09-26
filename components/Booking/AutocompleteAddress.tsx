@@ -93,8 +93,7 @@ return (
 
     {/* Pickup Field */}
     <div className="mb-3">
-      <input
-        type="text"
+      <input type="text"
         placeholder="Pickup Location"
         className="w-full p-3 bg-gray-100 rounded-lg outline-none focus:ring-2 focus:ring-yellow-400"
         value={source}
@@ -107,7 +106,7 @@ return (
             <h2
               key={index}
               className="p-2 hover:bg-gray-100 cursor-pointer rounded-md"
-              onClick={() => onSourceAddressClick(item)}
+              onMouseDown={() => onSourceAddressClick(item)}
             >
               {item.full_address}
             </h2>
@@ -118,11 +117,10 @@ return (
 
     {/* Dropoff Field */}
     <div className="mb-3">
-      <input type="text" placeholder="Dropoff Location"
-        className="w-full p-3 bg-gray-100 rounded-lg outline-none focus:ring-2 focus:ring-yellow-400"
-        value={destination}
+      <input type="text" placeholder="Dropoff Location" className="w-full p-3 bg-gray-100 rounded-lg outline-none focus:ring-2 focus:ring-yellow-400" 
+        value={destination ?? ""}
         onFocus={() => setActiveField("destination")}
-        onChange={(e) => setDestination(e.target.value)}
+        onChange={(e) => setDestination(e.target.value ?? "")}
       />
       {addressList?.suggestions?.length > 0 && activeField === "destination" && (
         <div className="shadow-md p-2 rounded-xl absolute w-full bg-white z-10">
@@ -130,7 +128,7 @@ return (
             <h2
               key={index}
               className="p-2 hover:bg-gray-100 cursor-pointer rounded-md"
-              onClick={() => onDestinationAddressClick(item)}
+              onMouseDown={() => onDestinationAddressClick(item)}
             >
               {item.full_address}
             </h2>
